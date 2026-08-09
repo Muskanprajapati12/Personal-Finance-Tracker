@@ -1,28 +1,27 @@
-# Personal Finance Tracker
+# 💰 Personal Finance Tracker (Python)
 
-## Overview
-Personal Finance Tracker is a Python console application that helps users record and manage daily expenses.
+A CLI-based Personal Finance Tracker built using Python, Data Analysis libraries (Pandas & NumPy), and Matplotlib for data visualization.
 
-## Features
-- Add a new expense
-- View all expenses
-- Calculate total expenses
-- Menu-driven interface
-- Input validation using exception handling
+---
 
-## Technologies Used
-- Python
+## 🌟 Key Features
+- **Add Transactions:** Record daily income and expenses with date, category, and description.
+- **Data Persistence:** Automatically creates and updates an expenses.csv file using *Pandas*.
+- **Financial Analytics:** Uses *NumPy* arrays to efficiently calculate total spendings and net balance.
+- **Data Visualization:** Generates visual charts using *Matplotlib*:
+  - **Pie Chart:** Categorical spending breakdown.
+  - **Bar Chart:** Income vs. Expense comparison.
 
-## How to Run
-1. Open the project in VS Code.
-2. Run the main.py file.
-3. Follow the menu instructions.
+---
 
-## Future Improvements
-- Save data in CSV or JSON file
-- Add monthly reports
-- Display charts using Matplotlib
-- Expense category analysis using Pandas
+## 🛠️ Tech Stack
+- **Language:** Python 3.x
+- **Libraries:** Pandas, NumPy, Matplotlib
+- **Storage:** CSV (Comma-Separated Values)
 
-## Author
-Muskan Prajapati
+---
+
+## 🚀 How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Muskanprajapati12/Personal-Finance-Tracker.git
